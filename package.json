@@ -1,0 +1,20 @@
+{
+  "name": "nodecode-cyber",
+  "main": "./lib/main.js",
+  "version": "0.0.0",
+  "description": "Ask Nodecode Cyber v1 about the selected text",
+  "keywords": [
+    "nodecode",
+    "ai",
+    "llm",
+    "cyber",
+    "deepseek",
+    "security"
+  ],
+  "repository": "https://github.com/nodecode-ai/pulsar-nodecode",
+  "license": "MIT",
+  "engines": {
+    "atom": ">=1.0.0 <2.0.0"
+  },
+  "dependencies": {}
+}

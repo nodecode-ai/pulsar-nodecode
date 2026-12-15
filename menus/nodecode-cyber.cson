@@ -1,0 +1,11 @@
+'menu': [
+  {
+    'label': 'Packages'
+    'submenu': [
+      'label': 'Nodecode Cyber v1'
+      'submenu': [
+        { 'label': 'Ask about selection', 'command': 'nodecode-cyber:ask' }
+      ]
+    ]
+  }
+]
